@@ -33,6 +33,14 @@ Everything here is small and finished rather than large and abandoned. Command-l
 | [hashman](https://github.com/ammar-root/hashman) | SHA-256 manifests for a directory: spot modified, missing and new files. |
 | [passcheck](https://github.com/ammar-root/passcheck) | Password strength check and random password generator. |
 | [csv2sql](https://github.com/ammar-root/csv2sql) | CSV to SQL inserts or a SQLite database, with inferred column types. |
+| [mdhtml](https://github.com/ammar-root/mdhtml) | Markdown to HTML converter for a practical subset of the syntax. |
+| [jsonq](https://github.com/ammar-root/jsonq) | Validate, pretty-print and query JSON with dotted paths. |
+| [taskdb](https://github.com/ammar-root/taskdb) | To-do list CLI backed by SQLite. |
+| [diskhog](https://github.com/ammar-root/diskhog) | Shows which directory entries use the most disk space. |
+| [wordstat](https://github.com/ammar-root/wordstat) | Word frequency and stats for English and Arabic text. |
+| [envdiff](https://github.com/ammar-root/envdiff) | Compares two .env files without printing secrets. |
+| [cronnext](https://github.com/ammar-root/cronnext) | Next run times for a 5-field cron expression. |
+| [minikv](https://github.com/ammar-root/minikv) | Tiny in-memory key-value store over HTTP. |
 
 Each one runs, has a test suite, and explains itself in its README.
 
