@@ -41,6 +41,8 @@ Everything here is small and finished rather than large and abandoned. Command-l
 | [envdiff](https://github.com/ammar-root/envdiff) | Compares two .env files without printing secrets. |
 | [cronnext](https://github.com/ammar-root/cronnext) | Next run times for a 5-field cron expression. |
 | [minikv](https://github.com/ammar-root/minikv) | Tiny in-memory key-value store over HTTP. |
+| [lead-intake-router](https://github.com/ammar-root/lead-intake-router) | Sample automation: parse, classify and route inbound messages. Built with AI assistance. |
+| [sales-report-automation](https://github.com/ammar-root/sales-report-automation) | Sample automation: clean an orders CSV and write a sales report. Built with AI assistance. |
 
 Each one runs, has a test suite, and explains itself in its README.
 
