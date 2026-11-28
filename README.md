@@ -29,6 +29,10 @@ Everything here is small and finished rather than large and abandoned. Command-l
 | [dotmgr](https://github.com/ammar-root/dotmgr) | Symlink-based dotfiles manager with backups and dry runs. |
 | [paclog](https://github.com/ammar-root/paclog) | Reads `pacman.log`: upgrade history, most-changed packages, date filters. |
 | [portpeek](https://github.com/ammar-root/portpeek) | Small TCP port scanner for checking machines you own. |
+| [logscan](https://github.com/ammar-root/logscan) | Summarises failed SSH logins from an auth log or the journal. |
+| [hashman](https://github.com/ammar-root/hashman) | SHA-256 manifests for a directory: spot modified, missing and new files. |
+| [passcheck](https://github.com/ammar-root/passcheck) | Password strength check and random password generator. |
+| [csv2sql](https://github.com/ammar-root/csv2sql) | CSV to SQL inserts or a SQLite database, with inferred column types. |
 
 Each one runs, has a test suite, and explains itself in its README.
 
