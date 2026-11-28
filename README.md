@@ -39,8 +39,6 @@ Everything here is small and finished rather than large and abandoned. Command-l
 | [diskhog](https://github.com/ammar-root/diskhog) | Shows which directory entries use the most disk space. |
 | [wordstat](https://github.com/ammar-root/wordstat) | Word frequency and stats for English and Arabic text. |
 | [envdiff](https://github.com/ammar-root/envdiff) | Compares two .env files without printing secrets. |
-| [cronnext](https://github.com/ammar-root/cronnext) | Next run times for a 5-field cron expression. |
-| [minikv](https://github.com/ammar-root/minikv) | Tiny in-memory key-value store over HTTP. |
 
 Each one runs, has a test suite, and explains itself in its README.
 
